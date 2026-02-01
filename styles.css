@@ -1,0 +1,415 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+body{
+    background-color: rgb(1, 1, 33);
+    color: white;
+    font-family: "Poppins",sans-serif;
+}
+/* Header section */
+nav{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    height: 70px;
+    background-color: rgb(26, 26, 52);
+}
+nav ul{
+    display: flex;
+    gap: 25px;
+}
+nav ul li{
+    list-style-type: none;
+}
+nav ul li a{
+    text-decoration: none;
+    color: white;
+}
+nav ul li a:hover{
+  color: rgb(147, 147, 255);
+  font-size: 1.01rem;
+  text-decoration: underline;
+}
+nav .left{
+    font-size: 1.5rem;
+}
+/* Hero section */
+.first_section{
+    display: flex;
+    justify-content: space-around;
+    margin: 90px 0px;
+    align-items: center;
+}
+.first_section>div{
+    width: 30%;
+}
+.left_section{
+    width: 30%;
+    font-size: 3rem;
+}
+.left_section .buttons{
+    padding: 40px 0px;
+}
+.left_section .buttons a{
+    text-decoration: none;
+    color: white;
+}
+.left_section .btn{
+    padding: 10px;
+    background-color: rgb(16, 27, 86);
+    color: white;
+    border: 2px solid rgb(255, 255, 255);
+    border-radius: 5px;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+.right_section {
+   width: 30%;  
+}
+.right_section img{
+
+}
+.name{
+    color:rgb(170, 86, 250);
+}
+#element{
+    color:rgb(170, 86, 250); 
+}
+main hr{
+    border: 0;
+    background: #9c97f1;
+    height: 1.2px;
+    margin: 60px 84px;
+}
+
+/* Work Experiance */
+.experiance{
+    color: white;
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+    padding: 10px 60px;
+    width:100%;
+}
+.exp_card{
+    display: flex;
+    gap: 15px;
+    justify-content: space-around;
+    align-items: center;
+    width:100%;
+}
+
+.experiance .title{
+    display: flex;
+    flex-direction: column;
+    justify-content:center;
+    gap: 20px;
+    padding: 0px 10px;
+    border-right: 2px solid white;
+
+}
+.experiance .title img{
+    width:30px;
+    height: 30px;
+
+}
+.experiance .title p{
+    font-size: 14px;
+}
+.exp_card .nodejs{
+    border: none;
+}
+
+/* Education */
+.education{
+    color: white;
+    display: flex;
+    flex-direction: column;
+    padding: 10px 60px;
+    gap: 50px;
+    width:100%;
+}
+.education h1{
+    padding-top: 50px;
+ }
+.education h2{
+    font-size: 18px;
+ }
+
+.educard{
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    align-items: center;
+    font-size: 14px;
+}
+.edubody{
+    border-right: 2px solid;
+}
+.dpel{
+    border: none;
+}
+/* ABOUT */
+.about_section {
+    padding: 50px;
+    text-align: center;
+}
+.about_section p {
+    margin-top: 20px;
+    width: 60%;
+    margin: auto;
+    color: rgb(200, 200, 200);
+}
+
+/* SERVICES */
+.services_section {
+    padding: 50px;
+    text-align: center;
+}
+
+.service_container {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin-top: 40px;
+}
+
+.service_card {
+    background: rgb(26, 26, 52);
+    padding: 25px;
+    width: 280px;
+    border-radius: 10px;
+    border: 2px solid #9c97f1;
+}
+.service_card:hover {
+    transform: scale(1.05);
+    transition: 0.3s;
+}
+
+/* PROJECTS */
+.projects_section {
+    text-align: center;
+    padding: 50px;
+}
+
+.project_grid {
+    display:grid;
+    grid-template-columns: repeat(3,280px);
+    justify-content: center;
+    gap: 40px;
+    margin-top: 40px;
+}
+
+.project_card {
+    width: 280px;
+    padding: 25px;
+    background-color: rgb(26, 26, 52);
+    border-radius: 10px;
+    border: 2px solid #9c97f1;
+}
+.project_card:hover {
+    transform: scale(1.05);
+    transition: 0.3s;
+}
+.project-link {
+    text-decoration: none; 
+    color: inherit; 
+    cursor: pointer; 
+}
+.project-link:hover .project_card {
+    transform: scale(1.05);
+    transition: 0.3s;
+    box-shadow: 0 4px 20px rgba(156, 151, 241, 0.5);
+}
+
+/* CONTACT */
+.contact_section {
+    text-align: center;
+    padding: 50px;
+}
+
+.contact_form {
+    display: flex;
+    flex-direction: column;
+    width: 350px;
+    margin: auto;
+    gap: 15px;
+}
+
+.contact_form input, .contact_form textarea {
+    padding: 10px;
+    border-radius: 5px;
+    border: none;
+}
+
+.contact_form button {
+    padding: 10px;
+    background-color: rgb(16, 27, 86);
+    color: white;
+    border: 2px solid white;
+    cursor: pointer;
+}
+
+/* FOOTER */
+footer {
+    margin-top: 50px;
+    padding: 20px;
+    text-align: center;
+    background-color: rgb(26, 26, 52);
+}
+
+
+   /* RESPONSIVE DESIGN */
+
+
+/* Tablets (max-width: 992px) */
+@media (max-width: 992px) {
+
+    /* Navbar */
+    nav {
+        flex-direction: column;
+        height: auto;
+        padding: 15px 0;
+        gap: 10px;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    /* Hero Section */
+    .first_section {
+        flex-direction: column;
+        text-align: center;
+        gap: 40px;
+    }
+
+    .first_section > div {
+        width: 80%;
+    }
+
+    .left_section {
+        font-size: 2.2rem;
+    }
+
+    .right_section img {
+        width: 100%;
+        max-width: 350px;
+    }
+
+    /* Experience */
+    .exp_card {
+        flex-wrap: wrap;
+        gap: 30px;
+    }
+
+    .experiance .title {
+        border-right: none;
+        border-bottom: 2px solid white;
+        padding-bottom: 20px;
+        width: 45%;
+    }
+
+    .exp_card .nodejs {
+        border-bottom: none;
+    }
+
+    /* Education */
+    .educard {
+        flex-wrap: wrap;
+        gap: 25px;
+    }
+
+    .edubody {
+        border-right: none;
+        border-bottom: 2px solid white;
+        padding-bottom: 15px;
+        width: 45%;
+    }
+
+    .dpel {
+        border-bottom: none;
+    }
+
+    /* Services */
+    .service_container {
+        flex-wrap: wrap;
+    }
+
+    /* Projects */
+    .project_grid {
+        grid-template-columns: repeat(2, 280px);
+    }
+}
+
+
+/* Mobile (max-width: 600px) */
+@media (max-width: 600px) {
+
+    /* Navbar */
+    nav ul {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    /* Hero */
+    .left_section {
+        font-size: 1.8rem;
+    }
+
+    .left_section .buttons {
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    /* Experience */
+    .experiance {
+        padding: 10px 20px;
+    }
+
+    .experiance .title {
+        width: 100%;
+        text-align: center;
+    }
+
+    /* Education */
+    .education {
+        padding: 10px 20px;
+    }
+
+    .edubody {
+        width: 100%;
+        text-align: center;
+    }
+
+    /* About */
+    .about_section p {
+        width: 90%;
+    }
+
+    /* Services */
+    .service_card {
+        width: 100%;
+    }
+
+    /* Projects */
+    .project_grid {
+        grid-template-columns: 1fr;
+    }
+
+    .project_card {
+        width: 100%;
+    }
+
+    /* Contact */
+    .contact_form {
+        width: 90%;
+    }
+}
+
